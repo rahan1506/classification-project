@@ -427,27 +427,47 @@ label[data-testid="stWidgetLabel"] p {{
 }}
 
 div[data-baseweb="select"] > div,
+div[data-baseweb="select"] > div > div,
+div[data-baseweb="input"],
 div[data-baseweb="input"] > div,
 div[data-baseweb="base-input"],
-.stDateInput > div > div {{
-    background-color: #141414 !important;
-    border: 1px solid #454545 !important;
-    border-radius: 10px !important;
+.stNumberInput div[data-baseweb="input"] > div,
+.stDateInput > div > div,
+.stDateInput div[data-baseweb="input"] > div {{
+    background-color: #1A1A1A !important;
     color: #FFFFFF !important;
     font-family: 'Manrope', sans-serif !important;
 }}
 
+div[data-baseweb="select"] > div,
+div[data-baseweb="input"],
+.stDateInput > div > div {{
+    border: 1px solid #454545 !important;
+    border-radius: 10px !important;
+}}
+
+div[data-baseweb="select"] > div > div {{
+    border: none !important;
+}}
+
 div[data-baseweb="select"] span,
+div[data-baseweb="select"] div,
 div[data-baseweb="select"] input,
 .stNumberInput input,
 .stDateInput input {{
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
+    caret-color: #FFB323 !important;
     background-color: transparent !important;
 }}
 
+.stNumberInput input,
+.stDateInput input {{
+    background-color: #1A1A1A !important;
+}}
+
 div[data-baseweb="select"] > div:focus-within,
-div[data-baseweb="input"] > div:focus-within,
+div[data-baseweb="input"]:focus-within,
 div[data-baseweb="base-input"]:focus-within {{
     border-color: #FFB323 !important;
     box-shadow: 0 0 0 1px #FFB323 !important;
@@ -463,9 +483,15 @@ div[data-baseweb="select"] svg,
 div[data-baseweb="popover"],
 div[data-baseweb="popover"] > div,
 ul[data-testid="stSelectboxVirtualDropdown"],
-div[data-baseweb="calendar"] {{
+div[data-baseweb="calendar"],
+div[data-baseweb="calendar"] > div {{
     background-color: #141414 !important;
     border: 1px solid #454545 !important;
+    color: #FFFFFF !important;
+}}
+
+div[data-baseweb="calendar"] button,
+div[data-baseweb="calendar"] div {{
     color: #FFFFFF !important;
 }}
 
